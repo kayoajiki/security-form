@@ -16,6 +16,7 @@ import { useState } from "react";
 type FormData = {
   email: string;
   name: string;
+  phone?: string;
   category: string;
   message: string;
 };
