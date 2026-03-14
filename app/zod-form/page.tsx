@@ -150,6 +150,26 @@ export default function ZodForm() {
             )}
           </div>
 
+          {/* 電話番号（任意） */}
+          <div className="mb-4">
+            <label className="block text-gray-700 text-sm font-bold mb-2">
+              電話番号
+            </label>
+            <input
+              type="text"
+              {...register("phone")}
+              className={`shadow border rounded w-full py-2 px-3 text-gray-700${
+                errors.phone ? " border-red-500" : ""
+              }`}
+              placeholder="10〜11桁の数字（ハイフンなし）"
+            />
+            {errors.phone && (
+              <p className="text-red-500 text-xs mt-1">
+                {errors.phone.message}
+              </p>
+            )}
+          </div>
+
           {/* お問い合わせ種別 */}
           <div className="mb-4">
             <label className="block text-gray-700 text-sm font-bold mb-2">

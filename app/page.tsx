@@ -95,6 +95,20 @@ export default function DangerousForm() {
             />
           </div>
 
+          {/* 電話番号（任意） */}
+          <div className="mb-4">
+            <label className="block text-gray-700 text-sm font-bold mb-2">
+              電話番号
+            </label>
+            <input
+              type="text"
+              name="phone"
+              className="shadow border rounded w-full py-2 px-3 text-gray-700"
+              placeholder="10〜11桁の数字（ハイフンなし）"
+            />
+          </div>
+
+
           {/* ----------------------------------------
               お問い合わせ種別
               required: 必須選択
